@@ -1,4 +1,4 @@
-<!-- ═══════════════════════════════════════════════════════════════
+[<!-- ═══════════════════════════════════════════════════════════════
      VEXON-Dev · Profile README
      Place this file in a public repo named exactly: VEXON-Dev
      (repo name must match your username → github.com/VEXON-Dev/VEXON-Dev)
@@ -191,3 +191,4 @@ vexon:
 <div align="center">
   <sub><b>VEXON</b> · Innovation is built, not imagined.</sub>
 </div>
+](https://github.com/VEXON-Dev)
