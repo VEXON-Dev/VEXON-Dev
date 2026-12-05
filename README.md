@@ -1,23 +1,23 @@
 
 <div align="center">
 
-<img src="assets/vexon-logo.webp" width="230" alt="VEXON Logo"/>
-
-# VEXON
-
-### DIGITAL ENGINEERING STUDIO
-
-**BUILD • INNOVATE • EVOLVE**
-
-Building ideas into digital experiences.
-
-تبدیل ایده‌ها به تجربه‌های دیجیتال
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=250&color=0:030207,35:16082b,70:35116b,100:090611&text=VEXON&fontSize=90&fontColor=ffffff&fontAlignY=43&desc=DIGITAL%20ENGINEERING%20%2F%20AI%20%2F%20SOFTWARE&descSize=14&descAlignY=67&animation=fadeIn" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/AI-ARTIFICIAL_INTELLIGENCE-8b5cf6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/SOFTWARE-DEVELOPMENT-18181b?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/WEB-TECHNOLOGIES-6d28d9?style=for-the-badge"/>
+<img src="assets/vexon-logo.webp" width="190" alt="VEXON Emblem"/>
+
+<br/>
+
+### INNOVATION IS BUILT, NOT IMAGINED.
+
+**BUILD / INNOVATE / EVOLVE**
+
+<br/>
+
+<img src="https://img.shields.io/badge/IDENTITY-VEXON-8b5cf6?style=for-the-badge&labelColor=090611"/>
+<img src="https://img.shields.io/badge/FOCUS-SOFTWARE-8b5cf6?style=for-the-badge&labelColor=090611"/>
+<img src="https://img.shields.io/badge/EXPLORING-AI-8b5cf6?style=for-the-badge&labelColor=090611"/>
 
 </div>
 
@@ -25,74 +25,80 @@ Building ideas into digital experiences.
 
 <div align="center">
 
-## ◈ ABOUT VEXON
+## 01 / THE DEVELOPER
+
+### Engineering the future.
 
 </div>
 
-**EN**
+**ENGLISH**
 
-I'm a developer passionate about software development, artificial intelligence, and creating useful digital products.
+I'm a technology enthusiast focused on software development, artificial intelligence, and building digital products.
 
-I enjoy learning new technologies, experimenting with ideas, and building practical applications through programming and AI-assisted development.
+I explore technologies, experiment with ideas, and develop practical solutions through programming and AI-assisted development.
 
-**FA**
+**فارسی**
 
-من علاقه‌مند به توسعه نرم‌افزار، هوش مصنوعی و ساخت محصولات دیجیتال کاربردی هستم.
+من علاقه‌مند به توسعه نرم‌افزار، هوش مصنوعی و ساخت محصولات دیجیتال هستم.
 
-به یادگیری فناوری‌های جدید، تجربه ایده‌های خلاقانه و توسعه برنامه‌های کاربردی با کمک برنامه‌نویسی و ابزارهای هوش مصنوعی علاقه دارم.
+با یادگیری فناوری‌های جدید، آزمایش ایده‌ها و استفاده از برنامه‌نویسی و ابزارهای هوش مصنوعی، روی توسعه راهکارهای کاربردی کار می‌کنم.
 
 ---
 
 <div align="center">
 
-## ◈ TECHNOLOGY STACK
+## 02 / TECHNOLOGY ECOSYSTEM
 
-<img src="https://skillicons.dev/icons?i=python,flask,html,css,js,git,github,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,flask,html,css,js,git,github,vscode&theme=dark" />
 
 </div>
 
 ---
 
-## ◈ WHAT I BUILD
+<div align="center">
+
+## 03 / AREAS OF EXPLORATION
+
+</div>
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🤖 AI & INTELLIGENCE
+### ◈ ARTIFICIAL INTELLIGENCE
 
-AI-powered applications and intelligent tools.
+Exploring AI-powered applications, intelligent assistants, and practical AI tools.
 
-ابزارها و اپلیکیشن‌های مبتنی بر هوش مصنوعی
+بررسی اپلیکیشن‌های هوشمند، دستیارهای مبتنی بر هوش مصنوعی و ابزارهای کاربردی.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🌐 WEB DEVELOPMENT
+### ◈ WEB ENGINEERING
 
-Modern websites and web applications.
+Developing modern websites, web applications, and digital experiences.
 
-وب‌سایت‌ها و اپلیکیشن‌های مدرن
+توسعه وب‌سایت‌ها، اپلیکیشن‌های وب و تجربه‌های دیجیتال مدرن.
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### ⚙️ AUTOMATION
+### ◈ AUTOMATION SYSTEMS
 
-Bots and automated workflows.
+Building bots and exploring workflow automation.
 
-ربات‌ها و فرایندهای خودکار
+ساخت ربات‌ها و بررسی سیستم‌های خودکارسازی.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🧩 DIGITAL PRODUCTS
+### ◈ SOFTWARE PRODUCTS
 
-Software platforms and SaaS solutions.
+Exploring SaaS platforms and useful software solutions.
 
-پلتفرم‌های نرم‌افزاری و محصولات SaaS
+بررسی پلتفرم‌های SaaS و راهکارهای نرم‌افزاری کاربردی.
 
 </td>
 </tr>
@@ -102,33 +108,34 @@ Software platforms and SaaS solutions.
 
 <div align="center">
 
-## ◈ CURRENT FOCUS
+## 04 / CURRENT DIRECTION
 
-**LEARN • CREATE • IMPROVE**
+**LEARN DEEPLY. BUILD CONSISTENTLY.**
 
 </div>
 
-- Python & Flask
-- Artificial Intelligence
-- Web Development
-- Practical Software Projects
+- Python & Flask development
+- Artificial Intelligence applications
+- Modern Web Technologies
+- Software engineering fundamentals
+- Building practical digital products
 
 ---
 
 <div align="center">
 
-## ◈ EXPLORE MY WORK
+## 05 / EXPLORE THE WORK
 
 <a href="https://github.com/VEXON-Dev?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-ALL_PROJECTS-7c3aed?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-8b5cf6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**VEXON**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:35116b,50:16082b,100:030207&section=footer"/>
 
-*Engineering the next possibility.*
+### V E X O N
 
-مهندسی فرصت‌های آینده
+**ENGINEERING THE NEXT POSSIBILITY.**
 
 </div>
