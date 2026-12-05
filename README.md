@@ -6,7 +6,7 @@
 <!-- ───────────── HEADER ───────────── -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=280&color=0:05050A,45:3B0F8C,100:8B5CF6&text=VEXON&fontColor=FFFFFF&fontSize=92&fontAlignY=40&desc=DIGITAL%20ENGINEERING%20%2F%20AI%20%2F%20SOFTWARE&descSize=18&descAlignY=62&animation=fadeIn" alt="VEXON banner" />
+<img width="100%" src="assets/banner.svg" alt="VEXON banner" />
 
 <a href="https://github.com/VEXON-Dev">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&lines=INNOVATION+IS+BUILT%2C+NOT+IMAGINED.;AI-Assisted+Developer+%7C+Python+%26+Web;Turning+ideas+into+real+products%2C+faster.;Building+AI-powered+apps+and+SaaS." alt="Typing animation" />
