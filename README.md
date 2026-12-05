@@ -158,18 +158,16 @@ flowchart LR
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" alt="divider" />
 
-<!-- ───────────── 05 / FEATURED PROJECTS ───────────── -->
-<h2 align="center">05 / FEATURED PROJECTS</h2>
+<!-- ───────────── 05 / PROJECTS ───────────── -->
+<h2 align="center">05 / PROJECTS</h2>
 
-<!-- Replace REPO-NAME-1 / REPO-NAME-2 with your real repository names -->
 <div align="center">
 
-<a href="https://github.com/VEXON-Dev/REPO-NAME-1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=VEXON-Dev&repo=REPO-NAME-1&theme=transparent&title_color=A78BFA&text_color=C9D1D9&icon_color=8B5CF6&border_color=2D2150" alt="Project 1" />
-</a>
-<a href="https://github.com/VEXON-Dev/REPO-NAME-2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=VEXON-Dev&repo=REPO-NAME-2&theme=transparent&title_color=A78BFA&text_color=C9D1D9&icon_color=8B5CF6&border_color=2D2150" alt="Project 2" />
-</a>
+<img src="https://img.shields.io/badge/STATUS-FIRST%20PROJECTS%20IN%20PROGRESS-8B5CF6?style=for-the-badge&labelColor=0B0B14" alt="Projects in progress" />
+
+<br/><br/>
+
+<sub><i>New AI-powered projects are being built right now. Follow along, they'll land here soon.</i></sub>
 
 </div>
 
@@ -177,15 +175,10 @@ flowchart LR
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" alt="divider" />
 
-<!-- ───────────── 06 / GITHUB ANALYTICS ───────────── -->
-<h2 align="center">06 / GITHUB ANALYTICS</h2>
+<!-- ───────────── 06 / GITHUB ACTIVITY ───────────── -->
+<h2 align="center">06 / GITHUB ACTIVITY</h2>
 
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=VEXON-Dev&show_icons=true&theme=transparent&title_color=A78BFA&text_color=C9D1D9&icon_color=8B5CF6&border_color=2D2150&rank_icon=github" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VEXON-Dev&layout=compact&theme=transparent&title_color=A78BFA&text_color=C9D1D9&border_color=2D2150" alt="Top languages" />
-
-<br/>
 
 <img src="https://streak-stats.demolab.com?user=VEXON-Dev&theme=transparent&stroke=2D2150&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&border=2D2150" alt="GitHub streak" />
 
