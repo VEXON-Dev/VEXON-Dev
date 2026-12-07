@@ -1,4 +1,4 @@
-```markdown
+
 <!--
 VEXON-Dev | GitHub Profile README
 Repository: VEXON-Dev/VEXON-Dev
@@ -249,7 +249,7 @@ I'm interested in connecting with developers, joining collaborative projects, an
 <!-- 09 / SYSTEM STATUS -->
 <h2 align="center">09 / SYSTEM STATUS</h2>
 
-```yaml
+
 vexon:
   identity: "VEXON"
   developer: "Pouya Razzaghi"
@@ -284,7 +284,6 @@ vexon:
 
   philosophy: "Build / Innovate / Evolve"
   status: "ONLINE"
-```
 
 <br/>
 
