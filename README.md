@@ -139,7 +139,7 @@ I'm especially interested in turning concepts into practical digital products an
 
 <br/>
 
-```mermaid
+
 %%{init: {'theme':'dark','themeVariables':{'primaryColor':'#2E1065','primaryTextColor':'#FFFFFF','primaryBorderColor':'#8B5CF6','lineColor':'#A78BFA','secondaryColor':'#1E1B4B','tertiaryColor':'#0B0B14','fontFamily':'monospace'}}}%%
 flowchart LR
     A([IDEA]) --> B([PLAN])
@@ -148,7 +148,7 @@ flowchart LR
     D --> E([IMPROVE])
     E --> F([SHIP])
     D -. iterate .-> C
-```
+
 
 <div align="center">
 
