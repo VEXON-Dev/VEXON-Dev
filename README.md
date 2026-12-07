@@ -129,28 +129,46 @@ I'm especially interested in turning concepts into practical digital products an
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" alt="divider" />
 
 <!-- 04 / WORKFLOW -->
+
+<!-- 04 / HOW I BUILD -->
 <h2 align="center">04 / HOW I BUILD</h2>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/WORKFLOW-AI--ASSISTED%20DEVELOPMENT-8B5CF6?style=for-the-badge&labelColor=0B0B14" />
+<img src="https://img.shields.io/badge/WORKFLOW-AI--ASSISTED%20DEVELOPMENT-8B5CF6?style=for-the-badge&labelColor=0B0B14" alt="AI Assisted Development" />
+
+<br/><br/>
 
 </div>
 
-<br/>
 
-
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#2E1065','primaryTextColor':'#FFFFFF','primaryBorderColor':'#8B5CF6','lineColor':'#A78BFA','secondaryColor':'#1E1B4B','tertiaryColor':'#0B0B14','fontFamily':'monospace'}}}%%
 flowchart LR
     A([IDEA]) --> B([PLAN])
     B --> C([DEVELOP])
     C --> D([TEST])
     D --> E([IMPROVE])
     E --> F([SHIP])
-    D -. iterate .-> C
+
+    D -.->|ITERATE| C
+    F -.->|FEEDBACK| A
+
+    style A fill:#2E1065,stroke:#8B5CF6,color:#FFFFFF
+    style B fill:#2E1065,stroke:#8B5CF6,color:#FFFFFF
+    style C fill:#2E1065,stroke:#8B5CF6,color:#FFFFFF
+    style D fill:#2E1065,stroke:#8B5CF6,color:#FFFFFF
+    style E fill:#2E1065,stroke:#8B5CF6,color:#FFFFFF
+    style F fill:#4C1D95,stroke:#A78BFA,color:#FFFFFF
 
 
 <div align="center">
+
+<br/>
+
+<img src="https://img.shields.io/badge/AI%20TOOLS-Claude-8B5CF6?style=flat-square&labelColor=0B0B14" alt="Claude" />
+<img src="https://img.shields.io/badge/LANGUAGE-Python-8B5CF6?style=flat-square&labelColor=0B0B14" alt="Python" />
+<img src="https://img.shields.io/badge/PLATFORM-GitHub-8B5CF6?style=flat-square&labelColor=0B0B14" alt="GitHub" />
+
+<br/><br/>
 
 <sub><i>AI is part of my workflow, but understanding, testing, and improving the result are essential parts of development.</i></sub>
 
@@ -159,6 +177,7 @@ flowchart LR
 <br/>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" height="2" alt="divider" />
+
 
 <!-- 05 / PRINCIPLES -->
 <h2 align="center">05 / PRINCIPLES</h2>
